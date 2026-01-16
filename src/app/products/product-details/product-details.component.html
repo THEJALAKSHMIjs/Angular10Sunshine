@@ -1,0 +1,29 @@
+@if (product) {
+  <div class="product-detail-card">
+    <div class="header">
+      
+      <span class="product-id ">#{{ product.id }}</span>
+    </div>
+
+    <div class="content">
+      <h3 class="name">{{ product.name }}</h3>
+
+      <p class="price">
+        ₹ {{ product.price }}
+      </p>
+
+      <p class="description">
+        {{ product.description }}
+      </p>
+    </div>
+
+    <div class="actions">
+      <a routerLink="/products" class="btn">← Back to Products</a>
+    </div>
+  </div>
+} @else {
+  <div class="error-card">
+    <p>Product not found.</p>
+    <a routerLink="/products" class="btn">← Back to Products</a>
+  </div>
+}

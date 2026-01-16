@@ -1,0 +1,20 @@
+<div class="products-wrapper">
+  <h2 class="page-title">Our Products</h2>
+
+  <ul class="product-list">
+    @for (product of products; track product.id) {
+      <li class="product-card">
+        <a [routerLink]="['/products', product.id]">
+          <div class="left">
+            <span class="badge">#{{ product.id }}</span>
+            <span class="name">{{ product.name }}</span>
+          </div>
+
+          <div class="right">
+            <span class="price">₹ {{ product.price }}</span>
+          </div>
+        </a>
+      </li>
+    }
+  </ul>
+</div>
